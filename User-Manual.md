@@ -2,14 +2,15 @@
 
 ***
 ## Contents
-1. Create an Auction
-2. Create an Item
-3. Link an Item to an Auction
-4. Bid on an Item
+1. [Create an Auction](#creating-an-auction)
+2. [Create an Item](#creating-an-item)
+3. [Link an Item to an Auction](#link-an-item-to-an-auction)
+4. [Bid on an Item](#bid-on-an-item)
 
 
 ## Creating an Auction
-1. From the drop down menu select Create -> Auction
+1. From the drop down menu select Create -> Auction 
+
  ![main screen](https://github.com/joevegan/iAuction/blob/master/screenshots/createAuction1.PNG)
 
 2. Enter a title, Start date, and end date for the Auction then click submit
@@ -36,6 +37,7 @@
  ![main screen](https://github.com/joevegan/iAuction/blob/master/screenshots/linkItem2.PNG)
 
 3. You should receive feedback if the item was successfully linked
+
  ![main screen](https://github.com/joevegan/iAuction/blob/master/screenshots/linkItem3.PNG)
 
 ## Bid on an item
@@ -46,6 +48,7 @@
  ![main screen](https://github.com/joevegan/iAuction/blob/master/screenshots/bid2.PNG)
 
 3. You should receive feedback if your bid was accepted
+
  ![main screen](https://github.com/joevegan/iAuction/blob/master/screenshots/bid3.PNG)
 
 
